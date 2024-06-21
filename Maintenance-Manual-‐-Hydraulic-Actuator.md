@@ -30,6 +30,7 @@ A hydraulic actuator is a device used in hydraulic systems to convert hydraulic 
    - **Seals and Gaskets:** High-quality seals and gaskets ensure leak-free operation and longevity.
    - **Maintenance:** Designed for easy disassembly and maintenance, reducing downtime and service costs.
 
+___
 
 ### Testing of a Hydraulic Actuator
 
@@ -64,6 +65,7 @@ A hydraulic actuator is a device used in hydraulic systems to convert hydraulic 
 
    h. Examine for any signs of leakage or damage post-operation.
 
+___
 
 ### Inspection of a Hydraulic Actuator
 
@@ -114,6 +116,7 @@ A hydraulic actuator is a device used in hydraulic systems to convert hydraulic 
    - Remove any residual magnetism.
    - Remove remaining magnetic particles.
    - Record the results of the inspection.
+___
 
 ### Repair of a Hydraulic Actuator
 
@@ -157,6 +160,7 @@ A hydraulic actuator is a device used in hydraulic systems to convert hydraulic 
 6. **Documentation:**
    - Record the repair process, that includes parts replaced and any issues encountered.
    - Update the maintenance log with repair details and test results.
+___
 
 ### Installation of a Hydraulic Actuator
 
