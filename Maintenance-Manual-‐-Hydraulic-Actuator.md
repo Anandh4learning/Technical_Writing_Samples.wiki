@@ -30,11 +30,16 @@ A hydraulic actuator is a device used in hydraulic systems to convert hydraulic 
    - **Seals and Gaskets:** High-quality seals and gaskets make sure the leak-free operation and longevity.
    - **Maintenance:** Designed for easy disassembly and maintenance, reducing downtime and service costs.
 
+![Alt text](https://github.com/Anandh4learning/Technical_Writer_Portfolio/blob/main/Signin%20Page%20-%20Github.JPG)
+
+
 ### Operation of a Hydraulic Actuator
 
 A hydraulic actuator uses the hydraulic fluid to generate mechanical motion. When the hydraulic system is activated, a hydraulic pump pushes fluid from the reservoir into the hydraulic actuator through the inlet port. The fluid enters the cylinder chamber and increases pressure against the piston. This pressure exerts force on the piston, causing it to move. In a linear actuator, the piston rod extends or retracts depending on which side of the piston the fluid enters. In a rotary actuator, the pressure causes rotational movement of the output shaft. Directional control valves direct the hydraulic fluid to either side of the piston and control the direction of movement. Flow control valves manage the rate at which fluid enters and leaves the hydraulic actuator, and control the speed of the piston's motion.
 
 As the piston moves, the hydraulic fluid on the opposite side of the piston is pushed out through the outlet port and returns to the reservoir, ready to circulate again. This process of fluid pressurization and piston movement continues as long as the hydraulic system is active, and allows for continuous and controlled operation of the hydraulic actuator. The entire system works seamlessly to convert hydraulic energy into the desired mechanical motion, whether it is linear extension and retraction or rotational movement. This process makes hydraulic actuators highly effective for a wide range of heavy-duty applications.
+
+![Alt text](https://github.com/Anandh4learning/Technical_Writer_Portfolio/blob/main/Signin%20Page%20-%20Github.JPG)
 
 ___
 
@@ -114,6 +119,9 @@ ___
 
    - Evenly apply magnetic particles to the surface of the hydraulic actuator.
 
+![Alt text](https://github.com/Anandh4learning/Technical_Writer_Portfolio/blob/main/Signin%20Page%20-%20Github.JPG)
+
+
 3. **Detection and Analysis:**
    - Look for patterns that indicate surface or near-surface defects.
    - Mark the location of any defects for further examination.
@@ -188,6 +196,9 @@ ___
 4. **Connecting Hydraulic Lines:**
    - Connect the hydraulic lines to the inlet and outlet ports of the hydraulic actuator.
    - Make sure that all connections are tight and free of leaks.
+
+![Alt text](https://github.com/Anandh4learning/Technical_Writer_Portfolio/blob/main/Signin%20Page%20-%20Github.JPG)
+
 
 5. **System Integration:**
    - Connect any necessary control lines or feedback sensors to the hydraulic actuator.
