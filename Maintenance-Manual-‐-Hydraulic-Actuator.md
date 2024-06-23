@@ -30,7 +30,7 @@ A hydraulic actuator is a device used in hydraulic systems to convert hydraulic 
    - **Seals and Gaskets:** High-quality seals and gaskets make sure the leak-free operation and longevity.
    - **Maintenance:** Designed for easy disassembly and maintenance, reducing downtime and service costs.
 
-![Alt text](https://github.com/Anandh4learning/Technical_Writer_Portfolio/blob/main/Signin%20Page%20-%20Github.JPG)
+![Alt text](https://github.com/Anandh4learning/Technical_Writing_Samples/blob/main/blank%20image.jpg))
 
 
 ### Operation of a Hydraulic Actuator
@@ -39,7 +39,7 @@ A hydraulic actuator uses the hydraulic fluid to generate mechanical motion. Whe
 
 As the piston moves, the hydraulic fluid on the opposite side of the piston is pushed out through the outlet port and returns to the reservoir, ready to circulate again. This process of fluid pressurization and piston movement continues as long as the hydraulic system is active, and allows for continuous and controlled operation of the hydraulic actuator. The entire system works seamlessly to convert hydraulic energy into the desired mechanical motion, whether it is linear extension and retraction or rotational movement. This process makes hydraulic actuators highly effective for a wide range of heavy-duty applications.
 
-![Alt text](https://github.com/Anandh4learning/Technical_Writer_Portfolio/blob/main/Signin%20Page%20-%20Github.JPG)
+![Alt text](https://github.com/Anandh4learning/Technical_Writing_Samples/blob/main/blank%20image.jpg)
 
 ___
 
@@ -119,7 +119,7 @@ ___
 
    - Evenly apply magnetic particles to the surface of the hydraulic actuator.
 
-![Alt text](https://github.com/Anandh4learning/Technical_Writer_Portfolio/blob/main/Signin%20Page%20-%20Github.JPG)
+![Alt text](https://github.com/Anandh4learning/Technical_Writing_Samples/blob/main/blank%20image.jpg)
 
 
 3. **Detection and Analysis:**
@@ -197,7 +197,7 @@ ___
    - Connect the hydraulic lines to the inlet and outlet ports of the hydraulic actuator.
    - Make sure that all connections are tight and free of leaks.
 
-![Alt text](https://github.com/Anandh4learning/Technical_Writer_Portfolio/blob/main/Signin%20Page%20-%20Github.JPG)
+![Alt text](https://github.com/Anandh4learning/Technical_Writing_Samples/blob/main/blank%20image.jpg)
 
 
 5. **System Integration:**
