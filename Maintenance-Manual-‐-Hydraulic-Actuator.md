@@ -5,22 +5,22 @@
 ### Description of a Hydraulic Actuator
 
 **Purpose:**
-A hydraulic actuator is a device used in hydraulic systems to convert hydraulic energy into mechanical motion. It is commonly used in machinery such as industrial presses, construction equipment, and robotics.
+A hydraulic actuator in hydraulic systems is to convert hydraulic energy into mechanical motion. It is commonly used in machinery such as industrial presses, construction equipment, and robotics.
 
 **Key Features:**
 
 1. **Design and Build:**
-   - **Housing:** The hydraulic actuator features a durable steel or aluminum housing to withstand high pressure and environmental conditions.
-   - **Components:** It consists of essential components including a cylinder, piston, piston rod, seals, and end caps.
+   - **Housing:** The hydraulic actuator features a durable steel or aluminum housing to hold high pressure and environmental conditions.
+   - **Components:** The hydraulic actuator consists of essential components including a cylinder, piston, piston rod, seals, and end caps.
 
 2. **Types of Hydraulic Actuators:**
-   - **Linear Actuators:** Generate linear motion. Commonly used in applications requiring straight-line movement.
-   - **Rotary Actuators:** Produce rotational motion. Suitable for applications needing angular movement.
+   - **Linear Actuators:** Generates linear motion. It is commonly used in applications requiring straight-line movement.
+   - **Rotary Actuators:** Produces rotational motion. It is suitable for applications needing angular movement.
 
 3. **Performance:**
-   - **Stroke Length:** The hydraulic actuator offers a stroke length of up to 11.81 in (or 300 mm), allowing for versatile applications.
-   - **Operating Pressure:** Capable of operating at pressures up to 1.03 barg, 15 psig, ensuring efficient power transmission.
-   - **Force Output:** Delivers a force output suitable for heavy-duty applications, depending on the cylinder size and operating pressure.
+   - **Stroke Length:** The hydraulic actuator offers a maximum stroke length of 11.81 in (or 300 mm), allowing for versatile applications.
+   - **Operating Pressure:** Able to operate at pressures up to 1.03 barg (15 psig), ensuring efficient power transmission.
+   - **Force Output:** Delivers a force output suitable for heavy-duty applications, depends on the cylinder size and operating pressure.
 
 4. **Connectivity:**
    - **Ports:** Standardized hydraulic ports make sure the compatibility with various hydraulic systems.
